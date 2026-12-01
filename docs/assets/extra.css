@@ -1,0 +1,117 @@
+/* Оформлення мокапів чату на сторінці «Приклади повідомлень».
+   Це лише презентація в документації — реальні повідомлення надсилає Bot Service.
+   Кольори підлаштовані під світлу й темну тему сайту. */
+
+.tg-chat {
+  --tg-bg: #dfe7ee;
+  --tg-head: #f2f5f7;
+  --tg-border: #c6d1db;
+  --tg-in: #ffffff;
+  --tg-text: #1b2733;
+  --tg-muted: #5c7183;
+  --tg-btn: #ffffff;
+  --tg-btn-border: #cfdae4;
+  --tg-sender: #3d7ab8;
+
+  max-width: 540px;
+  margin: 1.1rem auto 1.4rem;
+  border: 1px solid var(--tg-border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--tg-bg);
+  box-shadow: 0 2px 12px rgba(15, 30, 45, .1);
+  font-size: .84rem;
+  line-height: 1.5;
+}
+
+[data-md-color-scheme="slate"] .tg-chat {
+  --tg-bg: #0e1621;
+  --tg-head: #17212b;
+  --tg-border: #22303f;
+  --tg-in: #182533;
+  --tg-text: #e8eef5;
+  --tg-muted: #8fa3b8;
+  --tg-btn: #202b36;
+  --tg-btn-border: #2c3a48;
+  --tg-sender: #6ab3f3;
+}
+
+.tg-head {
+  display: flex;
+  justify-content: space-between;
+  gap: .6rem;
+  padding: .5rem .85rem;
+  background: var(--tg-head);
+  border-bottom: 1px solid var(--tg-border);
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  color: var(--tg-muted);
+}
+
+.tg-body {
+  display: flex;
+  flex-direction: column;
+  gap: .45rem;
+  padding: .75rem .7rem .9rem;
+}
+
+/* pre-line: переноси рядків зберігаються як у Telegram, відступи в джерелі
+   не впливають на вигляд */
+.tg-msg {
+  max-width: 90%;
+  padding: .5rem .7rem;
+  border-radius: 13px 13px 13px 4px;
+  background: var(--tg-in);
+  color: var(--tg-text);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.tg-msg b {
+  font-weight: 700;
+}
+
+.tg-sender {
+  display: block;
+  margin-bottom: .1rem;
+  font-size: .72rem;
+  font-weight: 700;
+  color: var(--tg-sender);
+}
+
+.tg-time {
+  display: block;
+  margin-top: .3rem;
+  font-size: .62rem;
+  text-align: right;
+  color: var(--tg-muted);
+}
+
+.tg-photo {
+  padding: .22rem .22rem .3rem;
+  white-space: normal;
+}
+
+.tg-photo img {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.tg-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+  margin-top: .5rem;
+}
+
+.tg-btn {
+  padding: .3rem .6rem;
+  border: 1px solid var(--tg-btn-border);
+  border-radius: 7px;
+  background: var(--tg-btn);
+  color: var(--tg-text);
+  font-size: .72rem;
+  white-space: nowrap;
+}

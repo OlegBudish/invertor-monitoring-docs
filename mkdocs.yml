@@ -53,6 +53,7 @@ nav:
       - Підключення обладнання: user/integrations.md
       - Чати та підписки: user/chats.md
       - Карта й сповіщення: user/notifications.md
+      - Приклади повідомлень: examples.md
       - Команди бота: user/commands.md
   - Де брати значення:
       - Огляд і вибір джерела: setup/index.md
@@ -69,6 +70,10 @@ nav:
 
 plugins:
   - search
+
+# Оформлення мокапів чату на сторінці «Приклади повідомлень»
+extra_css:
+  - assets/extra.css
 
 markdown_extensions:
   - admonition
