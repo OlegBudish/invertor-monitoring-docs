@@ -67,6 +67,7 @@ nav:
       - Оновлення й резервні копії: admin/maintenance.md
       - Діагностика: admin/diagnostics.md
   - FAQ: faq.md
+  - Зворотний зв'язок: feedback.md
 
 plugins:
   - search
@@ -102,3 +103,10 @@ markdown_extensions:
 
 extra:
   generator: false
+
+# Підвал на кожній сторінці: куди писати про помилку чи пропозицію.
+# Трекер живе в цьому ж репозиторії, бо репозиторій із кодом приватний.
+copyright: >-
+  Питання, помилки та пропозиції —
+  <a href="https://github.com/OlegBudish/invertor-monitoring-docs/issues" target="_blank" rel="noopener">GitHub Issues</a>.
+  Документація оновлена в грудні 2026.

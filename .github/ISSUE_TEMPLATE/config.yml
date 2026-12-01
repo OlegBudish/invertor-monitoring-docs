@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Документація платформи
+    url: https://olegbudish.github.io/invertor-monitoring-docs/
+    about: Інструкції, довідка «де брати значення», приклади повідомлень
+  - name: Приватно повідомити про секрет у документації
+    url: https://github.com/OlegBudish/invertor-monitoring-docs/security/advisories/new
+    about: Якщо в текстах помічено токен, пароль або дані клієнта — не пишіть у публічний issue
