@@ -1,0 +1,99 @@
+site_name: Telegram Monitoring Platform
+site_url: https://olegbudish.github.io/invertor-monitoring-docs/
+site_description: >-
+  Моніторинг інверторів Deye, Victron і MQTT-шлюзів через Telegram:
+  підключення обладнання, сповіщення, карти чату, експлуатація.
+
+docs_dir: docs
+
+# Репозиторій документації публічний — звідси беруться посилання
+# «Редагувати сторінку» в підвалі. Якщо репозиторій перейменовано, оновіть ці
+# три рядки.
+repo_url: https://github.com/OlegBudish/invertor-monitoring-docs
+repo_name: OlegBudish/invertor-monitoring-docs
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: uk
+  icon:
+    logo: material/solar-power-variant
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Темна тема
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Світла тема
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+    - content.action.edit
+
+nav:
+  - Головна: index.md
+  - Для користувача:
+      - Перші кроки: user/getting-started.md
+      - Підключення обладнання: user/integrations.md
+      - Чати та підписки: user/chats.md
+      - Карта й сповіщення: user/notifications.md
+      - Команди бота: user/commands.md
+  - Де брати значення:
+      - Огляд і вибір джерела: setup/index.md
+      - Deye Cloud: setup/deye.md
+      - Victron VRM: setup/victron.md
+      - MQTT-шлюз: setup/mqtt.md
+      - Безпека доступу: setup/security.md
+  - Адміністрування:
+      - Розгортання: admin/deploy.md
+      - Змінні оточення: admin/env.md
+      - Оновлення й резервні копії: admin/maintenance.md
+      - Діагностика: admin/diagnostics.md
+  - FAQ: faq.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra:
+  generator: false

@@ -1,0 +1,14 @@
+# Результат збірки MkDocs
+site/
+
+# Локальне оточення для перегляду документації
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Редактори й ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
