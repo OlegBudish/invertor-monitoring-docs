@@ -66,6 +66,7 @@ nav:
       - Змінні оточення: admin/env.md
       - Оновлення й резервні копії: admin/maintenance.md
       - Діагностика: admin/diagnostics.md
+      - Адміністрування користувачів: admin/users.md
   - FAQ: faq.md
   - Зворотний зв'язок: feedback.md
 
