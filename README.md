@@ -49,6 +49,34 @@ mkdocs build --strict
 2. Перший раз: **Settings → Pages → Source: GitHub Actions**.
 3. Якщо репозиторій перейменовано — оновіть `site_url` у `mkdocs.yml`.
 
+## Автоматичне перезбирання після змін у коді
+
+Публічна сторінка описує інтерфейс користувача — команди, майстер, формат
+сповіщень. Щоб вона не «відставала» від коду, приватний репозиторій на кожен
+push у `main` надсилає сюди подію `repository_dispatch` типу `docs-update`,
+і workflow перезбирає сайт.
+
+Налаштування робиться один раз:
+
+1. Створіть fine-grained token: GitHub → Settings → Developer settings →
+   Personal access tokens → Fine-grained tokens → New.
+   - Repository access: **Only select repositories** → `invertor-monitoring-docs`;
+   - Permissions: **Contents → Read and write** (цього достатньо для
+     `repository_dispatch`).
+   - Класичний token зі scope `public_repo` теж працює, бо цей репозиторій
+     публічний.
+2. У репозиторії з кодом: Settings → Secrets and variables → Actions →
+   New repository secret → ім'я `DOCS_REPO_TOKEN`, значення — токен.
+3. Перевірка: у репозиторії з кодом → Actions → «Оновити сайт документації» →
+   Run workflow. У логах цього репозиторію має з'явитися новий запуск.
+
+!!! note "Що саме автоматизується"
+
+    Workflow перезбирає сайт і фіксує, що документація актуальна на момент
+    коміту. **Текст сторінок він не переписує**: якщо змінилася команда, крок
+    майстра чи формат сповіщення — сторінку треба оновити тут, у `docs/`.
+    Автоматика гарантує, що зміна не загубиться в черзі, а не замінює автора.
+
 ## Правила публікації
 
 Репозиторій і сайт **публічні**, тому в документації не може бути:

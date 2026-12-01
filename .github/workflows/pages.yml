@@ -6,6 +6,10 @@ name: Документація → GitHub Pages
 on:
   push:
     branches: [main]
+  # Сигнал із приватного репозиторію з кодом: там змінився функціонал —
+  # перезбираємо сайт, щоб він не показував застарілий опис інтерфейсу.
+  repository_dispatch:
+    types: [docs-update]
   workflow_dispatch:
 
 permissions:
@@ -21,6 +25,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Джерело запуску
+        run: |
+          echo "Подія: ${{ github.event_name }}"
+          if [ "${{ github.event_name }}" = "repository_dispatch" ]; then
+            echo "Зміни в коді: ${{ github.event.client_payload.source_repo }} @ ${{ github.event.client_payload.sha }}"
+          fi
+
       - name: Отримати репозиторій
         uses: actions/checkout@v4
 
