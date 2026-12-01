@@ -59,7 +59,8 @@
 /* pre-line: переноси рядків зберігаються як у Telegram, відступи в джерелі
    не впливають на вигляд */
 .tg-msg {
-  max-width: 90%;
+  max-width: 92%;
+  align-self: flex-start;
   padding: .5rem .7rem;
   border-radius: 13px 13px 13px 4px;
   background: var(--tg-in);
@@ -88,7 +89,9 @@
   color: var(--tg-muted);
 }
 
+/* фото-повідомлення в Telegram займає всю ширину бульбашки */
 .tg-photo {
+  width: 92%;
   padding: .22rem .22rem .3rem;
   white-space: normal;
 }
@@ -96,6 +99,7 @@
 .tg-photo img {
   display: block;
   width: 100%;
+  height: auto;
   border-radius: 10px;
 }
 

@@ -15,19 +15,19 @@
 оновлюється на місці, а не надсилається заново кожні три хвилини.
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:05</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      <span class="tg-sender">Моніторинг</span>«Дім · Deye 5 кВт»
-      Режим інвертора: заряд 🔋🔄
-      Рівень заряду: 63%
-      🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜
-      Режим роботи: від мережі 🔌 🟢
-      Час роботи: 3г. 12хв.
-      Синхронізовано: 01.12.2026 · 14:05:27 🕐
-      <span class="tg-time">14:05</span>
-    </div>
+ <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:05</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   <span class="tg-sender">Моніторинг</span><b>«Дім · Deye 5 кВт»</b>
+   Режим інвертора: заряд 🔋🔄
+   Рівень заряду: 63%
+   🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜
+   Режим роботи: від мережі 🔌 🟢
+   Час роботи: 3г. 12хв.
+   Синхронізовано: 01.12.2026 · 14:05:27 🕐
+   <span class="tg-time">14:05</span>
   </div>
+ </div>
 </div>
 
 Що тут важливо:
@@ -44,13 +44,13 @@
 фото. Усередині — ті самі дані плюс індикатор зв'язку.
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:05</span></div>
-  <div class="tg-body">
-    <div class="tg-msg tg-photo">
-      <img src="assets/card-online.svg" alt="Карта: рівень заряду 63%, заряд, живлення від мережі, час роботи 3г. 12хв., ОНЛАЙН">
-      <span class="tg-time">14:05</span>
-    </div>
+ <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:05</span></div>
+ <div class="tg-body">
+  <div class="tg-msg tg-photo">
+   <img src="../assets/card-online.svg" alt="Карта: рівень заряду 63%, заряд, живлення від мережі, час роботи 3г. 12хв., ОНЛАЙН">
+   <span class="tg-time">14:05</span>
   </div>
+ </div>
 </div>
 
 !!! tip "Що вибрати"
@@ -67,49 +67,49 @@
 **Дані застаріли** (знімок старший за три інтервали опитування):
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:10</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      <span class="tg-sender">Моніторинг</span>«Дім · Deye 5 кВт»
-      ⚠️ Немає даних 9хв.
-      Режим інвертора: заряд 🔋🔄
-      Рівень заряду: 62%
-      🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜
-      Режим роботи: від мережі 🔌 🟢
-      Час роботи: 3г. 9хв.
-      Синхронізовано: 01.12.2026 · 13:56:12 🕐
-    </div>
+ <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:10</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   <span class="tg-sender">Моніторинг</span><b>«Дім · Deye 5 кВт»</b>
+   ⚠️ <b>Немає даних 9хв.</b>
+   Режим інвертора: заряд 🔋🔄
+   Рівень заряду: 62%
+   🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜
+   Режим роботи: від мережі 🔌 🟢
+   Час роботи: 3г. 9хв.
+   Синхронізовано: 01.12.2026 · 13:56:12 🕐
   </div>
+ </div>
 </div>
 
 **Немає зв'язку** (опитування падає: помилка API, виняток, розрив MQTT):
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:43</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      <span class="tg-sender">Моніторинг</span>«Дім · Deye 5 кВт»
-      🔴 Офлайн · немає зв'язку 47хв.
-      Режим інвертора: заряд 🔋🔄
-      Рівень заряду: 62%
-      🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜
-      Режим роботи: від мережі 🔌 🟢
-      Синхронізовано: 01.12.2026 · 13:56:12 🕐
-    </div>
+ <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:43</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   <span class="tg-sender">Моніторинг</span><b>«Дім · Deye 5 кВт»</b>
+   🔴 <b>Офлайн</b> · немає зв'язку 47хв.
+   Режим інвертора: заряд 🔋🔄
+   Рівень заряду: 62%
+   🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜
+   Режим роботи: від мережі 🔌 🟢
+   Синхронізовано: 01.12.2026 · 13:56:12 🕐
   </div>
+ </div>
 </div>
 
 У режимі офлайн рядок «Час роботи» зникає: лічильник продовжував би рахувати
 наперед, хоча даних немає. У варіанті `IMAGE` індикатор стає червоним:
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:43</span></div>
-  <div class="tg-body">
-    <div class="tg-msg tg-photo">
-      <img src="assets/card-offline.svg" alt="Карта: ОФЛАЙН 47 хвилин, останні дані 62%, час роботи не показується">
-      <span class="tg-time">14:43</span>
-    </div>
+ <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:43</span></div>
+ <div class="tg-body">
+  <div class="tg-msg tg-photo">
+   <img src="../assets/card-offline.svg" alt="Карта: ОФЛАЙН 47 хвилин, останні дані 62%, час роботи не показується">
+   <span class="tg-time">14:43</span>
   </div>
+ </div>
 </div>
 
 Жовтий варіант індикатора виглядає так само, лише з підписом
@@ -124,31 +124,31 @@
 **Попередження** (типово 20 % для хмар, 30 % для MQTT):
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>18:42</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      <span class="tg-sender">Моніторинг</span>⚠️ <b>Увага!</b>
-      Рівень заряду акумулятора низький.
-      ⚠️ Рекомендовано уникати користування ліфтами.<br>
-      Інтеграція: «Дім · Deye 5 кВт» · SOC: 18%
-      <span class="tg-time">18:42</span>
-    </div>
+ <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>18:42</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   <span class="tg-sender">Моніторинг</span>⚠️ <b>Увага!</b>
+   Рівень заряду акумулятора низький.
+   ⚠️ Рекомендовано уникати користування ліфтами.<br><br>
+   Інтеграція: «Дім · Deye 5 кВт» · SOC: 18%
+   <span class="tg-time">18:42</span>
   </div>
+ </div>
 </div>
 
 **Критичний рівень** (типово 10 % для хмар, 20 % для MQTT):
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>21:07</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      <span class="tg-sender">Моніторинг</span>🚨 <b>Терміново!</b>
-      Рівень заряду акумулятора критично низький.
-      🚨 Не користуйтесь будь ласка ліфтами, великий ризик застрягнути.<br>
-      Інтеграція: «Дім · Deye 5 кВт» · SOC: 9%
-      <span class="tg-time">21:07</span>
-    </div>
+ <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>21:07</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   <span class="tg-sender">Моніторинг</span>🚨 <b>Терміново!</b>
+   Рівень заряду акумулятора критично низький.
+   🚨 Не користуйтесь будь ласка ліфтами, великий ризик застрягнути.<br><br>
+   Інтеграція: «Дім · Deye 5 кВт» · SOC: 9%
+   <span class="tg-time">21:07</span>
   </div>
+ </div>
 </div>
 
 Якщо задати власний текст у налаштуваннях підписки, він замінить перші два
@@ -161,16 +161,16 @@
 режиму:
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>16:20</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      <span class="tg-sender">Моніторинг</span><b>«Дім · Deye 5 кВт»</b>
-      Інвертор перейшов в режим роботи від мережі 🔌 🟢
-      Поточний рівень заряду: 42% 🔋
-      Час роботи від акумулятора: 2г. 15хв. 🕐
-      <span class="tg-time">16:20</span>
-    </div>
+ <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>16:20</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   <span class="tg-sender">Моніторинг</span><b>«Дім · Deye 5 кВт»</b>
+   Інвертор перейшов в режим роботи від мережі 🔌 🟢
+   Поточний рівень заряду: 42% 🔋
+   Час роботи від акумулятора: 2г. 15хв. 🕐
+   <span class="tg-time">16:20</span>
   </div>
+ </div>
 </div>
 
 «Час роботи від акумулятора» — це тривалість **попереднього** режиму, тобто
@@ -185,38 +185,38 @@
 **Збій:**
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Моніторинг · особистий чат</span><span>14:12</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      ⚠️ <b>Інтеграція не отримує даних</b>
-      «Дім · Deye 5 кВт»
-      Причина: 429 Too Many Requests (Retry-After: 600)
-      Останні дані: 01.12.2026 13:56 (47 хв тому)
-      Моніторинг не оновлює карту та сповіщення, доки дані не надійдуть знову.
-      <div class="tg-btns">
-        <span class="tg-btn">🔧 Редагувати</span>
-        <span class="tg-btn">🔍 Перевірити зараз</span>
-      </div>
-      <div class="tg-btns">
-        <span class="tg-btn">📦 Мої інтеграції</span>
-      </div>
-      <span class="tg-time">14:12</span>
-    </div>
+ <div class="tg-head"><span>Моніторинг · особистий чат</span><span>14:12</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   ⚠️ <b>Інтеграція не отримує даних</b>
+   «Дім · Deye 5 кВт»
+   Причина: 429 Too Many Requests (Retry-After: 600)
+   Останні дані: 01.12.2026 13:56 (47 хв тому)
+   Моніторинг не оновлює карту та сповіщення, доки дані не надійдуть знову.
+   <div class="tg-btns">
+   <span class="tg-btn">🔧 Редагувати</span>
+   <span class="tg-btn">🔍 Перевірити зараз</span>
+   </div>
+   <div class="tg-btns">
+   <span class="tg-btn">📦 Мої інтеграції</span>
+   </div>
+   <span class="tg-time">14:12</span>
   </div>
+ </div>
 </div>
 
 **Відновлення** (без кнопок):
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Моніторинг · особистий чат</span><span>14:31</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      ✅ <b>Дані знову надходять</b>
-      «Дім · Deye 5 кВт»
-      Моніторинг відновлено: карта та сповіщення в чатах оновлюються.
-      <span class="tg-time">14:31</span>
-    </div>
+ <div class="tg-head"><span>Моніторинг · особистий чат</span><span>14:31</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   ✅ <b>Дані знову надходять</b>
+   «Дім · Deye 5 кВт»
+   Моніторинг відновлено: карта та сповіщення в чатах оновлюються.
+   <span class="tg-time">14:31</span>
   </div>
+ </div>
 </div>
 
 Повторні збої того самого стану не сповіщаються — інакше при постійній помилці
@@ -229,34 +229,34 @@
 **Успіх:**
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Моніторинг · особистий чат</span><span>12:03</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      ✅ Перевірку пройдено!
-      Інтеграція «Дім · Deye 5 кВт» працює коректно.
-      Залишилось прив'язати чат, щоб отримувати сповіщення.
-      <span class="tg-time">12:03</span>
-    </div>
+ <div class="tg-head"><span>Моніторинг · особистий чат</span><span>12:03</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   ✅ Перевірку пройдено!
+   Інтеграція «Дім · Deye 5 кВт» працює коректно.
+   Залишилось прив'язати чат, щоб отримувати сповіщення.
+   <span class="tg-time">12:03</span>
   </div>
+ </div>
 </div>
 
 **Помилка** — з причиною без секретів і кнопками виправлення:
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Моніторинг · особистий чат</span><span>12:04</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      ⚠️ Перевірку не пройдено.
-      Інтеграція «Дім · Deye 5 кВт» не запущена.
-      Причина: авторизація відхилена хмарою (код 401)
-      Виправте конфігурацію кнопкою нижче, потім перезапустіть перевірку.
-      <div class="tg-btns">
-        <span class="tg-btn">🔧 Виправити конфігурацію</span>
-        <span class="tg-btn">🔄 Перезапустити перевірку</span>
-      </div>
-      <span class="tg-time">12:04</span>
-    </div>
+ <div class="tg-head"><span>Моніторинг · особистий чат</span><span>12:04</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   ⚠️ Перевірку не пройдено.
+   Інтеграція «Дім · Deye 5 кВт» не запущена.
+   Причина: авторизація відхилена хмарою (код 401)
+   Виправте конфігурацію кнопкою нижче, потім перезапустіть перевірку.
+   <div class="tg-btns">
+   <span class="tg-btn">🔧 Виправити конфігурацію</span>
+   <span class="tg-btn">🔄 Перезапустити перевірку</span>
+   </div>
+   <span class="tg-time">12:04</span>
   </div>
+ </div>
 </div>
 
 ## Заявки для адміністратора
@@ -266,18 +266,18 @@
 перезапуску надсилається повторно.
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Системний чат · адміністратори</span><span>11:58</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      📋 <b>Заявка на доступ</b> #37
-      Ініціатор: Олена К. (id: 111222333)
-      <div class="tg-btns">
-        <span class="tg-btn">✅ Погодити</span>
-        <span class="tg-btn">❌ Відхилити</span>
-      </div>
-      <span class="tg-time">11:58</span>
-    </div>
+ <div class="tg-head"><span>Системний чат · адміністратори</span><span>11:58</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   📋 <b>Заявка на доступ</b> #37
+   Ініціатор: Олена К. (id: 111222333)
+   <div class="tg-btns">
+   <span class="tg-btn">✅ Погодити</span>
+   <span class="tg-btn">❌ Відхилити</span>
+   </div>
+   <span class="tg-time">11:58</span>
   </div>
+ </div>
 </div>
 
 ## Системний чат: технічні події
@@ -286,37 +286,37 @@
 помилки доставки в Telegram, постійні помилки API.
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Системний чат · адміністратори</span><span>14:12</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      ❌ ERROR
-      Категорія: <b>MQTT_FAILURES</b>
-      Сервіс: monitoring-service
-      Інтеграція: «Гараж · Victron» (#14)
-      Помилка: MQTT_CONNECTION_LOST — з'єднання з брокером втрачено
-      Стан: LOST_CONNECTION
-      Час: 01.12.2026 14:12:03
-      <span class="tg-time">14:12</span>
-    </div>
+ <div class="tg-head"><span>Системний чат · адміністратори</span><span>14:12</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   ❌ ERROR
+   Категорія: <b>MQTT_FAILURES</b>
+   Сервіс: monitoring-service
+   Інтеграція: «Гараж · Victron» (#14)
+   Помилка: MQTT_CONNECTION_LOST — з'єднання з брокером втрачено
+   Стан: LOST_CONNECTION
+   Час: 01.12.2026 14:12:03
+   <span class="tg-time">14:12</span>
   </div>
+ </div>
 </div>
 
 Коли проблема зникає:
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Системний чат · адміністратори</span><span>14:26</span></div>
-  <div class="tg-body">
-    <div class="tg-msg">
-      🟢 Відновлено (3 повторів поки тривало)
-      Категорія: <b>MQTT_FAILURES</b>
-      Сервіс: monitoring-service
-      Інтеграція: «Гараж · Victron» (#14)
-      Помилка: MQTT_CONNECTION_LOST
-      Стан: CONNECTED
-      Час: 01.12.2026 14:26:41
-      <span class="tg-time">14:26</span>
-    </div>
+ <div class="tg-head"><span>Системний чат · адміністратори</span><span>14:26</span></div>
+ <div class="tg-body">
+  <div class="tg-msg">
+   🟢 Відновлено (3 повторів поки тривало)
+   Категорія: <b>MQTT_FAILURES</b>
+   Сервіс: monitoring-service
+   Інтеграція: «Гараж · Victron» (#14)
+   Помилка: MQTT_CONNECTION_LOST
+   Стан: CONNECTED
+   Час: 01.12.2026 14:26:41
+   <span class="tg-time">14:26</span>
   </div>
+ </div>
 </div>
 
 Антиспам: перше повідомлення відкриває інцидент, повтори протягом 30 хвилин
@@ -329,13 +329,13 @@
 Вміст повідомлень однаковий — різниця лише в оформленні чату.
 
 <div class="tg-chat">
-  <div class="tg-head"><span>Канал «Сонячна станція» · 1 248 підписників</span><span>14:05</span></div>
-  <div class="tg-body">
-    <div class="tg-msg tg-photo">
-      <img src="assets/card-stale.svg" alt="Карта в каналі: жовтий індикатор НЕМАЄ ДАНИХ 9 хвилин, рівень заряду 62%">
-      <span class="tg-time">14:05</span>
-    </div>
+ <div class="tg-head"><span>Канал «Сонячна станція» · 1 248 підписників</span><span>14:05</span></div>
+ <div class="tg-body">
+  <div class="tg-msg tg-photo">
+   <img src="../assets/card-stale.svg" alt="Карта в каналі: жовтий індикатор НЕМАЄ ДАНИХ 9 хвилин, рівень заряду 62%">
+   <span class="tg-time">14:05</span>
   </div>
+ </div>
 </div>
 
 - **Група** — бот виглядає як учасник, під повідомленням видно автора,
