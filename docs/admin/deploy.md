@@ -79,15 +79,15 @@ docker compose ps
 docker compose ps
 
 # логи
-docker compose logs -f bot
-docker compose logs -f monitoring
+docker compose logs -f bot-service
+docker compose logs -f monitoring-service
 ```
 
 Ознаки здорового старту:
 
-- у `bot` — повідомлення про підключення до бази й запуск long polling без
+- у `bot-service` — повідомлення про підключення до бази й запуск long polling без
   повторів 429;
-- у `monitoring` — рядки про запуск і «heartbeat», файл `data/monitoring/heartbeat`
+- у `monitoring-service` — рядки про запуск і «heartbeat», файл `data/monitoring/heartbeat`
   оновлюється кожні 15 секунд;
 - healthcheck обох сервісів — `healthy`.
 
@@ -97,6 +97,27 @@ docker compose logs -f monitoring
 2. Переконайтеся, що ви стали суперадміністратором (з'явився `/clients`).
 3. Перевірте системний чат: туди має прийти тестове службове повідомлення.
 4. Подайте першу інтеграцію — [Де брати значення](../setup/index.md).
+
+## Крок 6. Резервні копії
+
+Коли стек стабільно працює, увімкніть щоденні копії в Backblaze B2:
+
+```bash
+curl https://rclone.org/install.sh | sudo bash
+sudo apt install -y age
+sudo install -d -m 0700 /etc/platform
+sudo age-keygen -o /etc/platform/age.key
+sudo age-keygen -y /etc/platform/age.key          # публічний ключ → AGE_RECIPIENT
+sudo rclone --config /etc/platform/rclone.conf config create b2 b2 \
+  account=<keyID> key=<applicationKey> hard_delete=true
+sudo bash ops/install.sh
+sudo nano /etc/platform/platform.env              # BOT_TOKEN, ADMIN_CHAT_ID, AGE_RECIPIENT, RCLONE_DEST
+sudo systemctl start platform-backup.service
+sudo platform-verify-restore
+```
+
+Приватний ключ `age` збережіть офлайн — без нього копії не розшифрувати.
+Повна інструкція: [Оновлення й резервні копії](maintenance.md#автоматичні-копії-в-backblaze-b2).
 
 ## Що вже налаштовано з коробки
 

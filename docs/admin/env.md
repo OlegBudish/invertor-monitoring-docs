@@ -3,6 +3,10 @@
 Усі налаштування задаються у файлі `.env` поруч із `docker-compose.yml`.
 Файл містить секрети — не додавайте його в git і тримайте права `600`.
 
+Окремо від стеку живуть налаштування резервного копіювання:
+`/etc/platform/platform.env` (див. [останній розділ](#резервне-копіювання-ops)).
+Це навмисно: бекап має працювати, навіть коли контейнери зупинені.
+
 !!! note "Позначки"
 
     «Типово» — значення, яке діє, якщо змінну не задано. Порожнє значення
@@ -81,6 +85,38 @@ Monitoring Service має **лише читання** плюс точкові д
 ```text
 MQTT_BROKERS=prod|Виробничий|ssl://mqtt.example.com:8883|prod-ca.crt,local|Локальний|tcp://192.168.1.10:1883
 ```
+
+## Резервне копіювання (ops)
+
+Ці змінні читають скрипти з `ops/` (команди `platform-backup`,
+`platform-verify-restore`, `platform-alert`). Файл — `/etc/platform/platform.env`,
+права `0600 root:root`, окремо від `.env` стеку. Секрети (токен, ключі) не
+комітяться.
+
+| Змінна | Призначення | Типово |
+|---|---|---|
+| `PLATFORM_REPO_DIR` | тека з `docker-compose.yml` | підставляє `install.sh` |
+| `PLATFORM_TZ` | часовий пояс імен файлів і розкладу | `Europe/Kyiv` |
+| `PLATFORM_STATE_DIR` | маркери, блокування, тимчасові файли | `/var/lib/platform` |
+| `PLATFORM_LOG_DIR` | файлові логи бекапу | `/var/log/platform` |
+| `BOT_TOKEN` | токен для прямих алертів (можна скопіювати з `.env`) | — |
+| `ADMIN_CHAT_ID` | одержувач алертів; `0` — перший з `SUPER_ADMIN_IDS` | `0` |
+| `SUPER_ADMIN_IDS` | резервний одержувач алертів | — |
+| `AGE_RECIPIENT` | публічний ключ `age1…` для шифрування | — (обов'язково) |
+| `AGE_IDENTITY` | приватний ключ для тестового відновлення | `/etc/platform/age.key` |
+| `RCLONE_CONFIG` | конфіг rclone поза домашньою текою | `/etc/platform/rclone.conf` |
+| `RCLONE_DEST` | `remote:bucket/префікс` | — (обов'язково) |
+| `KEEP_DAILY` | скільки щоденних копій тримати | `7` |
+| `KEEP_WEEKLY` | тижневих | `4` |
+| `KEEP_MONTHLY` | місячних | `3` |
+| `KEEP_PRE_UPDATE` | копій перед оновленням | `10` |
+| `BACKUP_MAX_AGE_HOURS` | поріг «застаріло» для перевірки о 12:00 | `30` |
+| `BACKUP_MIN_FREE_MB` | скільки вільного місця потрібно в `/var/lib/platform` до старту | `3072` |
+| `NOTIFY_SUCCESS` | `true` — звіт і про успішні копії | `false` |
+| `HEALTHCHECKS_BACKUP_URL`, `HEALTHCHECKS_CHECK_URL`, `HEALTHCHECKS_RESTORE_URL` | ping-URL healthchecks.io; порожньо — вимкнено | — |
+
+Після зміни файлу перезапускати нічого не треба: скрипти читають його при
+кожному запуску. Перевірка алертів — `sudo platform-alert "тест"`.
 
 ## Що змінювати не варто
 

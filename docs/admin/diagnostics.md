@@ -13,13 +13,13 @@
 
 ```bash
 docker compose ps
-docker inspect --format '{{.State.Health.Status}}' $(docker compose ps -q bot)
-docker inspect --format '{{.State.Health.Status}}' $(docker compose ps -q monitoring)
+docker inspect --format '{{.State.Health.Status}}' $(docker compose ps -q bot-service)
+docker inspect --format '{{.State.Health.Status}}' $(docker compose ps -q monitoring-service)
 ```
 
-- `bot` перевіряється HTTP-запитом до `/actuator/health`. `unhealthy` означає,
+- `bot-service` перевіряється HTTP-запитом до `/actuator/health`. `unhealthy` означає,
   зокрема, втрату бази: бот без БД працює, але нічого не робить.
-- `monitoring` перевіряється за файлом `data/monitoring/heartbeat`, який
+- `monitoring-service` перевіряється за файлом `data/monitoring/heartbeat`, який
   оновлює цикл опитування кожні 15 секунд.
 
 Healthcheck нічого не перезапускає — це індикатор для `docker ps`.
@@ -27,9 +27,9 @@ Healthcheck нічого не перезапускає — це індикато
 ## Логи
 
 ```bash
-docker compose logs -f bot
-docker compose logs -f monitoring
-docker compose logs --since 1h bot | grep -i -E 'error|fail'
+docker compose logs -f bot-service
+docker compose logs -f monitoring-service
+docker compose logs --since 1h bot-service | grep -i -E 'error|fail'
 ```
 
 Файлові логи — JSON, по одному рядку на запис: зручно фільтрувати.
@@ -78,17 +78,18 @@ ORDER BY next_attempt_at;
 
 | Симптом | Імовірна причина | Що робити |
 |---|---|---|
-| Карта не оновлюється, у чаті тихо | бота видалено з чату або забрали право писати | перевірте `docker compose logs bot`, поверніть бота; підписки ввімкнуться самі |
+| Карта не оновлюється, у чаті тихо | бота видалено з чату або забрали право писати | перевірте `docker compose logs bot-service`, поверніть бота; підписки ввімкнуться самі |
 | «Немає даних N» | джерело не публікує свіжі дані (Deye оновлює хмару раз на 1–5 хв) | перевірте сам пристрій у застосунку виробника |
 | «Офлайн» і червона позначка | помилка API, невірні дані, розрив MQTT | відкрийте картку інтеграції: там причина й «Перевірити зараз» |
-| Бот не відповідає на команди | бот не бачить БД або polling стоїть на 429 | `docker compose logs bot`, перевірте `unhealthy`, `TG_POLL_TIMEOUT_SECONDS` |
+| Бот не відповідає на команди | бот не бачить БД або polling стоїть на 429 | `docker compose logs bot-service`, перевірте `unhealthy`, `TG_POLL_TIMEOUT_SECONDS` |
 | У логах `429 Too Many Requests` | коротке опитування замість long polling або забагато надсилань | перевірте `TG_POLL_TIMEOUT_SECONDS` (має бути 30) і `RATE_LIMIT_*` |
 | `chat not found` / `bot was blocked` | чат видалено або бота заблокували | це постійна помилка: подія відкидається одразу, подивіться системний чат |
-| Контейнер `monitoring` вічно перезапускається | усі потоки daemon → JVM завершується з кодом 0 → політика перезапуску | перевірте, що цикл опитування живий; це дефект, а не налаштування |
+| Контейнер `monitoring-service` вічно перезапускається | усі потоки daemon → JVM завершується з кодом 0 → політика перезапуску | перевірте, що цикл опитування живий; це дефект, а не налаштування |
 | `OutOfMemoryError`, контейнер убито | глобальний OOM хоста вбиває найбільший процес | додайте swap, зменшіть ліміти heap, підніміть RAM VPS |
 | Після оновлення сервіс не стартує, `validate` падає | схема й сутності розійшлися | дивіться конкретну колонку в логах; відкат + відновлення з дампу |
 | Monitoring не підключається до бази | застарілий том: роль `monitoring` не створена | перевірте `SELECT rolname FROM pg_roles;`, створіть роль або переініціалізуйте том на порожній базі |
 | Системний чат мовчить | `ADMIN_CHAT_ID=0` або бот не в групі | перевірте `.env` і склад чату |
+| Немає нових резервних копій або прийшов алерт про збій | таймер не ввімкнений, B2/ключ age змінилися | `systemctl list-timers 'platform-backup*'`, `journalctl -u platform-backup -n 100`; докладно — [Оновлення й резервні копії](maintenance.md#автоматичні-копії-в-backblaze-b2) |
 
 ## Перевірка «ланцюга» вручну
 
