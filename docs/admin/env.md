@@ -112,6 +112,7 @@ MQTT_BROKERS=prod|Виробничий|ssl://mqtt.example.com:8883|prod-ca.crt,l
 | `KEEP_PRE_UPDATE` | копій перед оновленням | `10` |
 | `BACKUP_MAX_AGE_HOURS` | поріг «застаріло» для перевірки о 12:00 | `30` |
 | `BACKUP_MIN_FREE_MB` | скільки вільного місця потрібно в `/var/lib/platform` до старту | `3072` |
+| `BACKUP_EXCLUDE_TABLE_DATA` | таблиці (через пробіл), дані яких не потрапляють у копію; схема лишається. Порожньо — копіювати все | `outbox_events audit_log integration_checks dialog_states` |
 | `NOTIFY_SUCCESS` | `true` — звіт і про успішні копії | `false` |
 | `HEALTHCHECKS_BACKUP_URL`, `HEALTHCHECKS_CHECK_URL`, `HEALTHCHECKS_RESTORE_URL` | ping-URL healthchecks.io; порожньо — вимкнено | — |
 
