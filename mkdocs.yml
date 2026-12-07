@@ -2,7 +2,7 @@ site_name: Telegram Monitoring Platform
 site_url: https://olegbudish.github.io/invertor-monitoring-docs/
 site_description: >-
   Моніторинг інверторів Deye, Victron і MQTT-шлюзів через Telegram:
-  підключення обладнання, сповіщення, карти чату, експлуатація.
+  підключення обладнання, чати, сповіщення, карти стану.
 
 docs_dir: docs
 
@@ -55,18 +55,13 @@ nav:
       - Карта й сповіщення: user/notifications.md
       - Приклади повідомлень: examples.md
       - Команди бота: user/commands.md
+      - Для суперадміністратора: user/admin-guide.md
   - Де брати значення:
       - Огляд і вибір джерела: setup/index.md
       - Deye Cloud: setup/deye.md
       - Victron VRM: setup/victron.md
       - MQTT-шлюз: setup/mqtt.md
       - Безпека доступу: setup/security.md
-  - Адміністрування:
-      - Розгортання: admin/deploy.md
-      - Змінні оточення: admin/env.md
-      - Оновлення й резервні копії: admin/maintenance.md
-      - Діагностика: admin/diagnostics.md
-      - Адміністрування користувачів: admin/users.md
   - FAQ: faq.md
   - Зворотний зв'язок: feedback.md
 
