@@ -21,7 +21,7 @@
    <span class="tg-sender">Моніторинг</span><b>«Дім · Deye 5 кВт»</b>
    Режим інвертора: заряд 🔋🔄
    Рівень заряду: 63%
-   🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜
+   <span class="tg-bar"><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-off"></i><i class="tg-off"></i><i class="tg-off"></i><i class="tg-off"></i></span>
    Режим роботи: від мережі 🔌 🟢
    Час роботи: 3г. 12хв.
    Синхронізовано: 01.12.2026 · 14:05:27 🕐
@@ -74,7 +74,7 @@
    ⚠️ <b>Немає даних 9хв.</b>
    Режим інвертора: заряд 🔋🔄
    Рівень заряду: 62%
-   🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜
+   <span class="tg-bar"><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-off"></i><i class="tg-off"></i><i class="tg-off"></i><i class="tg-off"></i></span>
    Режим роботи: від мережі 🔌 🟢
    Час роботи: 3г. 9хв.
    Синхронізовано: 01.12.2026 · 13:56:12 🕐
@@ -92,7 +92,7 @@
    🔴 <b>Офлайн</b> · немає зв'язку 47хв.
    Режим інвертора: заряд 🔋🔄
    Рівень заряду: 62%
-   🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜
+   <span class="tg-bar"><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-off"></i><i class="tg-off"></i><i class="tg-off"></i><i class="tg-off"></i></span>
    Режим роботи: від мережі 🔌 🟢
    Синхронізовано: 01.12.2026 · 13:56:12 🕐
   </div>

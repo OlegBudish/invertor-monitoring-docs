@@ -119,3 +119,35 @@
   font-size: .72rem;
   white-space: nowrap;
 }
+
+/* Смуга заряду в мокапі текстової карти: у боті це емодзі зелених і білих
+   квадратів, але на частині систем шрифт їх не має і замість смуги видно
+   «квадратики з хрестиками». Тому в документації смуга малюється CSS і
+   виглядає однаково всюди. */
+.tg-bar {
+  display: inline-flex;
+  gap: 2px;
+  vertical-align: middle;
+}
+
+.tg-bar i {
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  border-radius: 3px;
+}
+
+.tg-bar .tg-on {
+  background: #3fb950;
+}
+
+.tg-bar .tg-off {
+  background: #e3e8ec;
+  border: 1px solid #c6d1db;
+  box-sizing: border-box;
+}
+
+[data-md-color-scheme="slate"] .tg-bar .tg-off {
+  background: #2a3744;
+  border-color: #3a4a5a;
+}
