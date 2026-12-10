@@ -1,5 +1,7 @@
 # Зворотний зв'язок
 
+Посилання на цю сторінку є в повідомленні `/start` — рядок «💬 Зворотний зв'язок».
+
 Про помилку в документації, проблему з ботом чи пропозицію пишіть у
 **[GitHub Issues](https://github.com/OlegBudish/invertor-monitoring-docs/issues/new/choose)**.
 
