@@ -41,7 +41,6 @@ App Secret) і **акаунт, який бачить станцію** (email + �
 | `email` | email акаунта-спостерігача, якому надали станцію | так |
 | `password` | пароль акаунта-спостерігача | так |
 | `companyId` | лише для business-акаунта; звичайному — `-` | ні |
-| `accessTokenDaysValid` | скільком дням має відповідати виданий токен; `-` = дефолт | ні |
 | `pollIntervalSeconds` | 180–300 с, `-` = дефолт 180 с | ні |
 | `warningSocThreshold`, `criticalSocThreshold` | 20 / 10, `-` = дефолт | ні |
 
