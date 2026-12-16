@@ -33,7 +33,7 @@ Victron віддає дані через VRM API. Вхід за логіном �
 |---|---|---|
 | `idSite` | число з адреси VRM: `vrm.victronenergy.com/installation/123456/dashboard` | так |
 | `token` | VRM → Preferences → Integrations → Access tokens | так |
-| `pollIntervalSeconds` | 180–300 с, `-` = дефолт 180 с | ні |
+| `pollIntervalSeconds` | 180–300 с (мінімум 120 с), `-` = дефолт 180 с | ні |
 | `warningSocThreshold`, `criticalSocThreshold` | 20 / 10, `-` = дефолт | ні |
 
 ## 4. Що саме читається

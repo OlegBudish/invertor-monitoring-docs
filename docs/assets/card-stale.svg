@@ -3,7 +3,7 @@
      role="img" aria-labelledby="title desc">
 
     <title id="title">Карта-зображення зі застарілими даними</title>
-    <desc id="desc">Приклад карти IMAGE: останній знімок старший за три інтервали, жовтий індикатор «НЕМАЄ ДАНИХ · 9хв.», дані останнього успішного опитування.</desc>
+    <desc id="desc">Приклад карти IMAGE: знімок старший за поріг застарілості (для хмари ≈ 24 хв), жовтий індикатор «НЕМАЄ ДАНИХ · 30хв.», дані останнього успішного опитування.</desc>
 
     <defs>
         <linearGradient id="green" x1="0" y1="0" x2="1" y2="0">
@@ -19,12 +19,12 @@
         <text x="40" y="68" font-size="34" font-weight="700" fill="#f1f5f9">Дім · Deye 5 кВт</text>
         <text x="40" y="100" font-size="17" letter-spacing="0.4" fill="#8fa3b8">Deye Cloud · опитування кожні 180 с</text>
 
-        <rect x="870" y="38" width="190" height="44" rx="22" fill="#4a3a1f"/>
-        <circle cx="896" cy="60" r="7" fill="#ffc766"/>
-        <text x="914" y="66" font-size="15" font-weight="700" letter-spacing="1" fill="#ffdca8">НЕМАЄ ДАНИХ · 9хв.</text>
+        <rect x="850" y="38" width="210" height="44" rx="22" fill="#4a3a1f"/>
+        <circle cx="876" cy="60" r="7" fill="#ffc766"/>
+        <text x="894" y="66" font-size="15" font-weight="700" letter-spacing="1" fill="#ffdca8">НЕМАЄ ДАНИХ · 30хв.</text>
 
         <text x="1060" y="108" text-anchor="end" font-size="17" font-weight="700"
-              fill="#b6c4d2">01.12.2026 · 13:56:12</text>
+              fill="#b6c4d2">01.12.2026 · 13:44:12</text>
     </g>
 
     <path d="M40 126 H1060" stroke="#35465a" stroke-width="1.5"/>

@@ -64,20 +64,21 @@
 Карта не зникає й не «зависає» зі старими цифрами без попередження — вона
 показує, що дані не свіжі.
 
-**Дані застаріли** (знімок старший за три інтервали опитування):
+**Дані застаріли** (для хмари — знімок старший за ~24 хв при інтервалі 180 с;
+лаг до 20 хв вважається нормальним і не позначається):
 
 <div class="tg-chat">
- <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:10</span></div>
+ <div class="tg-head"><span>Група «Дім» · 6 учасників</span><span>14:14</span></div>
  <div class="tg-body">
   <div class="tg-msg">
    <span class="tg-sender">Моніторинг</span><b>«Дім · Deye 5 кВт»</b>
-   ⚠️ <b>Немає даних 9хв.</b>
+   ⚠️ <b>Немає даних 30хв.</b>
    Режим інвертора: заряд 🔋🔄
    Рівень заряду: 62%
    <span class="tg-bar"><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-on"></i><i class="tg-off"></i><i class="tg-off"></i><i class="tg-off"></i><i class="tg-off"></i></span>
    Режим роботи: від мережі 🔌 🟢
    Час роботи: 3г. 9хв.
-   Синхронізовано: 01.12.2026 · 13:56:12 🕐
+   Синхронізовано: 01.12.2026 · 13:44:12 🕐
   </div>
  </div>
 </div>
@@ -267,7 +268,7 @@
  <div class="tg-head"><span>Канал «Сонячна станція» · 1 248 підписників</span><span>14:05</span></div>
  <div class="tg-body">
   <div class="tg-msg tg-photo">
-   <img src="../assets/card-stale.svg" alt="Карта в каналі: жовтий індикатор НЕМАЄ ДАНИХ 9 хвилин, рівень заряду 62%">
+   <img src="../assets/card-stale.svg" alt="Карта в каналі: жовтий індикатор НЕМАЄ ДАНИХ 30 хвилин, рівень заряду 62%">
    <span class="tg-time">14:05</span>
   </div>
  </div>
